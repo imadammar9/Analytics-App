@@ -16,6 +16,8 @@ Every dashboard has a date picker, a filter sidebar, a PDF export, and light and
 
 ## Privacy
 
+- The page opens behind a password screen. Only a SHA-256 hash of the password is in the code. This keeps casual visitors out; it is not server-side security, which is fine because no data is stored on the site.
+
 - Files you import never leave your device.
 - The built-in sample ("Open sample export") has patient names replaced with "Patient 0001" style labels.
 - The utilization dashboard never shows member names or national IDs.
